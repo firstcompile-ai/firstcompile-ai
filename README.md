@@ -62,39 +62,49 @@ I focus on turning practical ideas into working software while continuously shar
 
 **Android**
 
-[https://img.shields.io/badge/Kotlin-0B0F0D?style=for-the-badge&logo=kotlin&logoColor=39FF14]
-[https://img.shields.io/badge/Java-0B0F0D?style=for-the-badge&logo=openjdk&logoColor=39FF14]
-[https://img.shields.io/badge/Jetpack_Compose-0B0F0D?style=for-the-badge&logo=jetpackcompose&logoColor=39FF14]
-[https://img.shields.io/badge/Android-0B0F0D?style=for-the-badge&logo=android&logoColor=39FF14]
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-0B0F0D?style=for-the-badge&logo=kotlin&logoColor=39FF14" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Java-0B0F0D?style=for-the-badge&logo=openjdk&logoColor=39FF14" alt="Java" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-0B0F0D?style=for-the-badge&logo=jetpackcompose&logoColor=39FF14" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Android-0B0F0D?style=for-the-badge&logo=android&logoColor=39FF14" alt="Android" />
+</p>
 
 **Frontend**
 
-[https://img.shields.io/badge/HTML5-0B0F0D?style=for-the-badge&logo=html5&logoColor=39FF14]
-[https://img.shields.io/badge/CSS3-0B0F0D?style=for-the-badge&logo=css3&logoColor=39FF14]
-[https://img.shields.io/badge/JavaScript-0B0F0D?style=for-the-badge&logo=javascript&logoColor=39FF14]
-[https://img.shields.io/badge/React-0B0F0D?style=for-the-badge&logo=react&logoColor=39FF14]
+<p>
+  <img src="https://img.shields.io/badge/HTML5-0B0F0D?style=for-the-badge&logo=html5&logoColor=39FF14" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-0B0F0D?style=for-the-badge&logo=css3&logoColor=39FF14" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-0B0F0D?style=for-the-badge&logo=javascript&logoColor=39FF14" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-0B0F0D?style=for-the-badge&logo=react&logoColor=39FF14" alt="React" />
+</p>
 
 **Backend & Database**
 
-[https://img.shields.io/badge/Firebase-0B0F0D?style=for-the-badge&logo=firebase&logoColor=39FF14]
-[https://img.shields.io/badge/Supabase-0B0F0D?style=for-the-badge&logo=supabase&logoColor=39FF14]
-[https://img.shields.io/badge/Node.js-0B0F0D?style=for-the-badge&logo=nodedotjs&logoColor=39FF14]
-[https://img.shields.io/badge/REST_APIs-0B0F0D?style=for-the-badge&logo=postman&logoColor=39FF14]
+<p>
+  <img src="https://img.shields.io/badge/Firebase-0B0F0D?style=for-the-badge&logo=firebase&logoColor=39FF14" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Supabase-0B0F0D?style=for-the-badge&logo=supabase&logoColor=39FF14" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Node.js-0B0F0D?style=for-the-badge&logo=nodedotjs&logoColor=39FF14" alt="Node.js" />
+  <img src="https://img.shields.io/badge/REST_APIs-0B0F0D?style=for-the-badge&logo=postman&logoColor=39FF14" alt="REST APIs" />
+</p>
 
 **AI & Programming**
 
-[https://img.shields.io/badge/Python-0B0F0D?style=for-the-badge&logo=python&logoColor=39FF14]
-[https://img.shields.io/badge/AI_APIs-0B0F0D?style=for-the-badge&logo=googlegemini&logoColor=39FF14]
-[https://img.shields.io/badge/AI_Integration-0B0F0D?style=for-the-badge&logo=probot&logoColor=39FF14]
-[https://img.shields.io/badge/AI_Agents-0B0F0D?style=for-the-badge&logo=probot&logoColor=39FF14]
-[https://img.shields.io/badge/Prompt_Engineering-0B0F0D?style=for-the-badge&logo=google-gemini&logoColor=39FF14]
+<p>
+  <img src="https://img.shields.io/badge/Python-0B0F0D?style=for-the-badge&logo=python&logoColor=39FF14" alt="Python" />
+  <img src="https://img.shields.io/badge/AI_APIs-0B0F0D?style=for-the-badge&logo=googlegemini&logoColor=39FF14" alt="AI APIs" />
+  <img src="https://img.shields.io/badge/AI_Integration-0B0F0D?style=for-the-badge&logo=probot&logoColor=39FF14" alt="AI Integration" />
+  <img src="https://img.shields.io/badge/AI_Agents-0B0F0D?style=for-the-badge&logo=probot&logoColor=39FF14" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-0B0F0D?style=for-the-badge&logo=google-gemini&logoColor=39FF14" alt="Prompt Engineering" />
+</p>
 
 **Development Tools**
 
-[https://img.shields.io/badge/Git-0B0F0D?style=for-the-badge&logo=git&logoColor=39FF14]
-[https://img.shields.io/badge/GitHub-0B0F0D?style=for-the-badge&logo=github&logoColor=39FF14]
-[https://img.shields.io/badge/GitHub_Actions-0B0F0D?style=for-the-badge&logo=githubactions&logoColor=39FF14]
-[https://img.shields.io/badge/Termux-0B0F0D?style=for-the-badge&logo=gnubash&logoColor=39FF14]
+<p>
+  <img src="https://img.shields.io/badge/Git-0B0F0D?style=for-the-badge&logo=git&logoColor=39FF14" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0B0F0D?style=for-the-badge&logo=github&logoColor=39FF14" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-0B0F0D?style=for-the-badge&logo=githubactions&logoColor=39FF14" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Termux-0B0F0D?style=for-the-badge&logo=gnubash&logoColor=39FF14" alt="Termux" />
+</p>
 
 ---
 
