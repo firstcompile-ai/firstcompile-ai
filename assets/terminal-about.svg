@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="term-title term-desc">
+  <title id="term-title">Developer Profile Terminal</title>
+  <desc id="term-desc">Obsidian terminal card detailing Md. Shahid's engineering focus and architecture.</desc>
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C09"/>
+      <stop offset="100%" stop-color="#0C1510"/>
+    </linearGradient>
+    <style>
+      .cursor { animation: blink 1s step-end infinite; }
+      .bar1 { animation: pulseW 3s ease-in-out infinite; }
+      .bar2 { animation: pulseW 3.8s ease-in-out infinite reverse; }
+      .bar3 { animation: pulseW 4.4s ease-in-out infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+      @keyframes pulseW { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.45; } }
+    </style>
+  </defs>
+
+  <!-- Main Window -->
+  <rect x="2" y="2" width="1196" height="296" rx="16" fill="url(#termBg)" stroke="#1B4226" stroke-width="1.8"/>
+
+  <!-- Top Bar -->
+  <path d="M 2 18 Q 2 2 18 2 L 1182 2 Q 1198 2 1198 18 L 1198 40 L 2 40 Z" fill="#0E1A13"/>
+  <line x1="2" y1="40" x2="1198" y2="40" stroke="#183A22" stroke-width="1"/>
+  <circle cx="28" cy="21" r="5.5" fill="#FF5F56"/>
+  <circle cx="48" cy="21" r="5.5" fill="#FFBD2E"/>
+  <circle cx="68" cy="21" r="5.5" fill="#39FF14"/>
+  <text x="600" y="26" text-anchor="middle" fill="#7EA888" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">shahid@firstcompile: ~/profile.json</text>
+
+  <!-- Left JSON Output -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5">
+    <text x="34" y="74" fill="#39FF14" font-weight="700">$</text>
+    <text x="52" y="74" fill="#D5F5DC">cat developer_profile.json</text>
+
+    <text x="34" y="106" fill="#6E9979">{</text>
+    <text x="56" y="132" fill="#39FF14">"developer"<tspan fill="#8FB89A">: </tspan><tspan fill="#FFFFFF">"Md. Shahid (First Compile)"</tspan><tspan fill="#6E9979">,</tspan></text>
+    <text x="56" y="158" fill="#39FF14">"organization"<tspan fill="#8FB89A">: </tspan><tspan fill="#FFFFFF">"Flexible Software"</tspan><tspan fill="#6E9979">,</tspan></text>
+    <text x="56" y="184" fill="#39FF14">"location"<tspan fill="#8FB89A">: </tspan><tspan fill="#FFFFFF">"Bihar, India"</tspan><tspan fill="#6E9979">,</tspan></text>
+    <text x="56" y="210" fill="#39FF14">"core_focus"<tspan fill="#8FB89A">: [</tspan><tspan fill="#00F5D4">"Native Android"</tspan><tspan fill="#6E9979">, </tspan><tspan fill="#00F5D4">"Full-Stack Web"</tspan><tspan fill="#6E9979">, </tspan><tspan fill="#00F5D4">"AI Agents &amp; Local LLMs"</tspan><tspan fill="#8FB89A">]</tspan><tspan fill="#6E9979">,</tspan></text>
+    <text x="56" y="236" fill="#39FF14">"workflow"<tspan fill="#8FB89A">: </tspan><tspan fill="#FFFFFF">"Mobile-First Engineering • Termux + GitHub Actions CI/CD"</tspan><tspan fill="#6E9979">,</tspan></text>
+    <text x="56" y="262" fill="#39FF14">"philosophy"<tspan fill="#8FB89A">: </tspan><tspan fill="#A9F5B8">"Zero fluff. Ship real, functional, high-craft software."</tspan></text>
+    <text x="34" y="284" fill="#6E9979">}</text>
+    <rect class="cursor" x="52" y="271" width="8" height="15" fill="#39FF14"/>
+  </g>
+
+  <!-- Right Telemetry Panel -->
+  <rect x="850" y="64" width="314" height="206" rx="12" fill="#09130D" stroke="#183A22" stroke-width="1.2"/>
+  <text x="872" y="92" fill="#39FF14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">ENGINEERING TELEMETRY</text>
+  <line x1="872" y1="104" x2="1142" y2="104" stroke="#16351E" stroke-width="1"/>
+
+  <!-- Bar 1 -->
+  <text x="872" y="130" fill="#C9E8CF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">ANDROID / KOTLIN</text>
+  <text x="1142" y="130" text-anchor="end" fill="#39FF14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">96%</text>
+  <rect x="872" y="138" width="270" height="7" rx="3.5" fill="#122618"/>
+  <rect class="bar1" x="872" y="138" width="258" height="7" rx="3.5" fill="#39FF14"/>
+
+  <!-- Bar 2 -->
+  <text x="872" y="176" fill="#C9E8CF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">AI INTEGRATION / LLMS</text>
+  <text x="1142" y="176" text-anchor="end" fill="#00F5D4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">92%</text>
+  <rect x="872" y="184" width="270" height="7" rx="3.5" fill="#122618"/>
+  <rect class="bar2" x="872" y="184" width="248" height="7" rx="3.5" fill="#00F5D4"/>
+
+  <!-- Bar 3 -->
+  <text x="872" y="222" fill="#C9E8CF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">WEB / ZERO-BACKEND</text>
+  <text x="1142" y="222" text-anchor="end" fill="#00E676" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">90%</text>
+  <rect x="872" y="230" width="270" height="7" rx="3.5" fill="#122618"/>
+  <rect class="bar3" x="872" y="230" width="242" height="7" rx="3.5" fill="#00E676"/>
+</svg>

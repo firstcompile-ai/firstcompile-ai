@@ -1,203 +1,135 @@
-<!-- ============================================================ -->
-<!-- FIRST COMPILE | GITHUB PROFILE README                        -->
-<!-- Developer: Md. Shahid                                        -->
-<!-- Account:   https://github.com/firstcompile-ai                -->
-<!-- Brand:     #39FF14 · #050505 · #0B0F0D · #102B16             -->
-<!-- ============================================================ -->
-
 <div align="center">
-
-<img src="assets/first-compile-header.svg" alt="First Compile — Md. Shahid | Software Engineer &amp; AI Developer" width="100%" />
-
-<br />
-
-<a href="https://github.com/firstcompile-ai">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=600&lines=Md.+Shahid+%7C+First+Compile;Student+%26+Independent+Builder;Software+Engineer+%7C+AI+Developer;Android+%26+Full-Stack+Web+Developer;Code.+Build.+Deploy.+Innovate." alt="Code. Build. Deploy. Innovate. — Turning Ideas into Intelligent Software." width="100%" />
-</a>
-
-<sub><b>Turning Ideas into Intelligent Software.</b></sub>
-
-<br /><br />
-
-<a href="https://github.com/firstcompile-ai">
-  <img src="https://img.shields.io/badge/GitHub-firstcompile--ai-0B0F0D?style=for-the-badge&logo=github&logoColor=39FF14" alt="GitHub: firstcompile-ai" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=firstcompile-ai&style=for-the-badge&color=39FF14&label=PROFILE+VIEWS&base=0" alt="Profile Views for firstcompile-ai" />
-
+  <img src="assets/first-compile-header.svg" alt="First Compile — Md. Shahid" width="100%" />
 </div>
 
 <br />
 
-## 👨‍💻 About Me
+<div align="center">
+  <a href="https://github.com/firstcompile-ai">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=39FF14&center=true&vCenter=true&width=760&lines=Full-Stack+Android+%26+Web+Developer;Building+AI-Powered+Apps+%26+On-Device+LLM+Agents;Mobile-First+DevOps+%E2%80%A2+Termux+%2B+GitHub+Actions+CI%2FCD;Code.+Build.+Deploy.+Innovate." alt="Typing SVG" />
+  </a>
+</div>
 
-Hi, I'm **Md. Shahid** — a **student**, **independent builder**, and technology enthusiast behind **First Compile**.
+<div align="center">
+  <a href="mailto:officialshahid156@gmail.com">
+    <img src="https://img.shields.io/badge/Email-officialshahid156%40gmail.com-0B0F0D?style=for-the-badge&logo=gmail&logoColor=39FF14" alt="Email" />
+  </a>
+  <a href="https://github.com/firstcompile-ai?tab=followers">
+    <img src="https://img.shields.io/github/followers/firstcompile-ai?label=Followers&style=for-the-badge&color=0B0F0D&labelColor=0B0F0D&logo=github&logoColor=39FF14" alt="GitHub Followers" />
+  </a>
+  <img src="https://img.shields.io/badge/Studio-Flexible%20Software-0B0F0D?style=for-the-badge&logo=vercel&logoColor=39FF14" alt="Flexible Software" />
+  <img src="https://komarev.com/ghpvc/?username=firstcompile-ai&label=Profile%20Views&color=39FF14&labelColor=0B0F0D&style=for-the-badge" alt="Profile Views" />
+</div>
 
-I focus on turning practical ideas into working software while continuously sharpening my engineering fundamentals. My areas of interest include:
+<br />
 
-- **Android Application Development** — building clean, responsive mobile experiences.
-- **Full-Stack Web Development** — connecting modern frontends with reliable backends.
-- **AI-Powered Applications** — integrating AI APIs into useful everyday software.
-- **AI Agents & Automation** — designing workflows that simplify repetitive tasks.
-- **Backend Integrations** — working with REST APIs, authentication, and cloud databases.
-- **Continuous Learning** — experimenting, debugging, and improving with every build.
+<div align="center">
+  <img src="assets/section-divider.svg" alt="Divider" width="100%" />
+</div>
 
----
+<br />
 
-## ⚡ What I Build
+## System Identity
 
-| Domain | Focus |
+<div align="center">
+  <img src="assets/terminal-about.svg" alt="Developer Profile Terminal" width="100%" />
+</div>
+
+<br />
+
+## Core Engineering Domains
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Native Android Engineering</h3>
+      <p>Building production-grade Android applications with <strong>Kotlin</strong>, <strong>Jetpack Compose</strong>, and <strong>Material 3</strong>. Focused on obsidian glassmorphic interfaces, smooth motion, vector-first iconography, and direct signed APK/AAB pipelines.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>AI Systems &amp; On-Device LLMs</h3>
+      <p>Integrating multi-provider AI ecosystems (<strong>Gemini</strong>, <strong>Groq</strong>, <strong>OpenRouter</strong>) alongside locally compiled <strong>llama.cpp</strong> inference servers, voice-driven assistants, and 3D lip-syncing web/native avatars.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Full-Stack Web &amp; Zero-Backend</h3>
+      <p>Architecting responsive web apps and real-time mobile backends using <strong>React</strong>, <strong>Firebase Realtime Database</strong>, <strong>Supabase</strong>, and custom REST integrations designed for speed and zero unnecessary overhead.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Mobile-First CI/CD &amp; Automation</h3>
+      <p>Engineering end-to-end software directly from mobile environments using <strong>Termux</strong>, <strong>GitHub CLI</strong>, and automated <strong>GitHub Actions</strong> workflows for continuous compilation, release signing, and instant distribution.</p>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<div align="center">
+  <img src="assets/section-divider.svg" alt="Divider" width="100%" />
+</div>
+
+<br />
+
+## Featured Builds &amp; Initiatives
+
+| Project | Domain | Architecture &amp; Highlights | Status |
+| :--- | :--- | :--- | :--- |
+| **CloudDroid IDE** | Mobile DevTools | Native Android IDE with embedded AArch64 Linux PRoot terminal, keystore signing &amp; GitHub Actions APK/AAB automation | ![Active](https://img.shields.io/badge/ACTIVE-0B0F0D?style=flat-square&logo=statuspage&logoColor=39FF14) |
+| **Vortex AI** | AI Assistant | Zero-backend Kotlin &amp; Jetpack Compose AI client with multi-provider routing, voice input &amp; GitHub release auto-updater | ![Shipped](https://img.shields.io/badge/SHIPPED-0B0F0D?style=flat-square&logo=checkmarx&logoColor=00F5D4) |
+| **Venom AI** | Voice &amp; 3D AI | Jarvis-inspired Android voice assistant featuring real-time 3D `.vrm`/`.glb` lip-sync rendering with local &amp; cloud LLMs | ![In Progress](https://img.shields.io/badge/BUILDING-0B0F0D?style=flat-square&logo=dependabot&logoColor=39FF14) |
+| **SnapHost** | Web Runtime | Native Kotlin &amp; WebContainers studio to run local HTML, CSS, JS, and React projects directly on-device | ![Active](https://img.shields.io/badge/ACTIVE-0B0F0D?style=flat-square&logo=statuspage&logoColor=39FF14) |
+
+<br />
+
+<div align="center">
+  <img src="assets/section-divider.svg" alt="Divider" width="100%" />
+</div>
+
+<br />
+
+## Technology Stack
+
+<div align="center">
+
+| Layer | Technologies |
 | :--- | :--- |
-| **Android App Development** | Modern native Android apps with Kotlin and Jetpack Compose |
-| **Full-Stack Web Development** | Responsive interfaces and end-to-end web applications |
-| **AI Application Development** | AI-powered tools, assistants, and intelligent software features |
-| **AI Agents & Automation** | Agentic workflows, scripting, and task automation |
-| **Backend Development** | REST APIs, cloud databases, and third-party integrations |
-| **Developer Tools & CI/CD** | Automated build pipelines, workflows, and engineering utilities |
-
----
-
-## 🛠️ Tech Stack
-
-*Technologies I use, explore, and work with across my builds.*
-
-**Android**
-
-<p>
-  <img src="https://img.shields.io/badge/Kotlin-0B0F0D?style=for-the-badge&logo=kotlin&logoColor=39FF14" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Java-0B0F0D?style=for-the-badge&logo=openjdk&logoColor=39FF14" alt="Java" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-0B0F0D?style=for-the-badge&logo=jetpackcompose&logoColor=39FF14" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Android-0B0F0D?style=for-the-badge&logo=android&logoColor=39FF14" alt="Android" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-0B0F0D?style=for-the-badge&logo=html5&logoColor=39FF14" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-0B0F0D?style=for-the-badge&logo=css3&logoColor=39FF14" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-0B0F0D?style=for-the-badge&logo=javascript&logoColor=39FF14" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-0B0F0D?style=for-the-badge&logo=react&logoColor=39FF14" alt="React" />
-</p>
-
-**Backend & Database**
-
-<p>
-  <img src="https://img.shields.io/badge/Firebase-0B0F0D?style=for-the-badge&logo=firebase&logoColor=39FF14" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Supabase-0B0F0D?style=for-the-badge&logo=supabase&logoColor=39FF14" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Node.js-0B0F0D?style=for-the-badge&logo=nodedotjs&logoColor=39FF14" alt="Node.js" />
-  <img src="https://img.shields.io/badge/REST_APIs-0B0F0D?style=for-the-badge&logo=postman&logoColor=39FF14" alt="REST APIs" />
-</p>
-
-**AI & Programming**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-0B0F0D?style=for-the-badge&logo=python&logoColor=39FF14" alt="Python" />
-  <img src="https://img.shields.io/badge/AI_APIs-0B0F0D?style=for-the-badge&logo=googlegemini&logoColor=39FF14" alt="AI APIs" />
-  <img src="https://img.shields.io/badge/AI_Integration-0B0F0D?style=for-the-badge&logo=probot&logoColor=39FF14" alt="AI Integration" />
-  <img src="https://img.shields.io/badge/AI_Agents-0B0F0D?style=for-the-badge&logo=probot&logoColor=39FF14" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-0B0F0D?style=for-the-badge&logo=google-gemini&logoColor=39FF14" alt="Prompt Engineering" />
-</p>
-
-**Development Tools**
-
-<p>
-  <img src="https://img.shields.io/badge/Git-0B0F0D?style=for-the-badge&logo=git&logoColor=39FF14" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-0B0F0D?style=for-the-badge&logo=github&logoColor=39FF14" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-0B0F0D?style=for-the-badge&logo=githubactions&logoColor=39FF14" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Termux-0B0F0D?style=for-the-badge&logo=gnubash&logoColor=39FF14" alt="Termux" />
-</p>
-
----
-
-## 🔭 What I'm Building Next
-
-This account is just getting started, and public repositories will be added here as projects are ready to share. Areas I'm actively working toward:
-
-- **Intelligent AI Applications** — practical software powered by modern AI APIs.
-- **Modern Android Applications** — focused mobile experiences built with clean UI.
-- **Full-Stack Web Platforms** — responsive, end-to-end web products.
-- **AI Agents & Automation** — reliable tools that streamline real workflows.
-- **Useful Developer Tools** — lightweight utilities that improve everyday coding.
-
-<!-- Add featured project cards here once public repositories are published under firstcompile-ai -->
-
----
-
-## 🧠 Development Philosophy
-
-- **Build real solutions** that solve tangible problems.
-- **Prioritize functionality and user experience** over unnecessary complexity.
-- **Write maintainable code** that is clear and easy to evolve.
-- **Learn continuously** by building, breaking, and refining.
-- **Experiment thoughtfully** with emerging tools and technologies.
-- **Use AI responsibly** as a development partner, not a substitute for understanding.
-
----
-
-## 🎯 Current Focus & Learning
-
-- **Kotlin & Jetpack Compose** — deepening modern Android UI and app architecture.
-- **Full-Stack Engineering** — strengthening frontend-to-backend integration patterns.
-- **AI APIs & Intelligent Agents** — exploring practical agent workflows and prompt design.
-- **Software Architecture** — writing cleaner, more testable, and modular code.
-- **CI/CD & Automation** — improving automated builds and release workflows.
-- **Modern App Development** — keeping up with evolving tools and engineering practices.
-
----
-
-## 📊 GitHub Analytics
-
-> *This account (`firstcompile-ai`) is newly created, so public repository and contribution metrics will grow naturally over time.*
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=firstcompile-ai&show_icons=true&bg_color=0B0F0D&title_color=39FF14&text_color=FFFFFF&icon_color=39FF14&border_color=102B16&hide_border=false" alt="First Compile GitHub Stats" width="460" />
-
-<br /><br />
-
-<img src="https://streak-stats.demolab.com/?user=firstcompile-ai&background=0B0F0D&border=102B16&stroke=39FF14&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A1A1AA" alt="First Compile Contribution Streak" width="460" />
+| **Android &amp; Mobile** | <img src="https://img.shields.io/badge/Kotlin-0B0F0D?style=for-the-badge&logo=kotlin&logoColor=39FF14" alt="Kotlin" /> <img src="https://img.shields.io/badge/Java-0B0F0D?style=for-the-badge&logo=openjdk&logoColor=39FF14" alt="Java" /> <img src="https://img.shields.io/badge/Jetpack_Compose-0B0F0D?style=for-the-badge&logo=jetpackcompose&logoColor=39FF14" alt="Jetpack Compose" /> <img src="https://img.shields.io/badge/Android-0B0F0D?style=for-the-badge&logo=android&logoColor=39FF14" alt="Android" /> |
+| **Frontend &amp; Web** | <img src="https://img.shields.io/badge/HTML5-0B0F0D?style=for-the-badge&logo=html5&logoColor=39FF14" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0B0F0D?style=for-the-badge&logo=css3&logoColor=39FF14" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-0B0F0D?style=for-the-badge&logo=javascript&logoColor=39FF14" alt="JavaScript" /> <img src="https://img.shields.io/badge/React-0B0F0D?style=for-the-badge&logo=react&logoColor=39FF14" alt="React" /> |
+| **Backend &amp; Cloud** | <img src="https://img.shields.io/badge/Firebase-0B0F0D?style=for-the-badge&logo=firebase&logoColor=39FF14" alt="Firebase" /> <img src="https://img.shields.io/badge/Supabase-0B0F0D?style=for-the-badge&logo=supabase&logoColor=39FF14" alt="Supabase" /> <img src="https://img.shields.io/badge/Node.js-0B0F0D?style=for-the-badge&logo=nodedotjs&logoColor=39FF14" alt="Node.js" /> <img src="https://img.shields.io/badge/REST_APIs-0B0F0D?style=for-the-badge&logo=postman&logoColor=39FF14" alt="REST APIs" /> |
+| **AI &amp; Agents** | <img src="https://img.shields.io/badge/Python-0B0F0D?style=for-the-badge&logo=python&logoColor=39FF14" alt="Python" /> <img src="https://img.shields.io/badge/Gemini_API-0B0F0D?style=for-the-badge&logo=googlegemini&logoColor=39FF14" alt="Gemini API" /> <img src="https://img.shields.io/badge/AI_Agents-0B0F0D?style=for-the-badge&logo=probot&logoColor=39FF14" alt="AI Agents" /> <img src="https://img.shields.io/badge/Local_LLMs-0B0F0D?style=for-the-badge&logo=huggingface&logoColor=39FF14" alt="Local LLMs" /> |
+| **DevOps &amp; Tooling** | <img src="https://img.shields.io/badge/Git-0B0F0D?style=for-the-badge&logo=git&logoColor=39FF14" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-0B0F0D?style=for-the-badge&logo=github&logoColor=39FF14" alt="GitHub" /> <img src="https://img.shields.io/badge/GitHub_Actions-0B0F0D?style=for-the-badge&logo=githubactions&logoColor=39FF14" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Termux-0B0F0D?style=for-the-badge&logo=gnubash&logoColor=39FF14" alt="Termux" /> |
 
 </div>
 
 <br />
 
-<details>
-<summary><b>Top Languages</b> (populates automatically once public code repositories are added)</summary>
+<div align="center">
+  <img src="assets/section-divider.svg" alt="Divider" width="100%" />
+</div>
+
 <br />
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=firstcompile-ai&layout=compact&bg_color=0B0F0D&title_color=39FF14&text_color=FFFFFF&border_color=102B16" alt="First Compile Top Languages" width="380" />
-</div>
-</details>
 
-<!-- Note: github-readme-activity-graph.vercel.app currently returns HTTP 402 (unavailable) and was intentionally omitted to prevent broken images. -->
-
----
-
-## 🏆 GitHub Achievements
+## Live GitHub Telemetry
 
 <div align="center">
-
-<img src="https://github-trophies.vercel.app/?username=firstcompile-ai&theme=matrix&no-frame=false&no-bg=false&column=3&margin-w=10&margin-h=10&title=-LongTimeUser,NewUser,Commits,Repositories,Stars,Followers,Issues,PullRequest" alt="First Compile GitHub Trophies" width="460" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=firstcompile-ai&show_icons=true&bg_color=0B0F0D&title_color=39FF14&icon_color=39FF14&text_color=E2F7E6&border_color=183D22&border_radius=12" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=firstcompile-ai&layout=compact&bg_color=0B0F0D&title_color=39FF14&text_color=E2F7E6&border_color=183D22&border_radius=12" height="175" alt="Top Languages" />
 </div>
 
-<!-- Using github-trophies.vercel.app mirror because github-profile-trophy.vercel.app currently returns HTTP 402. -->
-
----
-
-## 🌱 My Journey
-
-Every developer starts from a first compile.
-
-As a student, my journey is built around curiosity, hands-on experimentation, and practical problem-solving. Rather than chasing shortcuts, I focus on learning how systems work, shipping step by step, and improving my craft with every iteration.
-
-**First Compile** represents that mindset — starting clean, staying curious, and turning ideas into intelligent software.
-
----
-
-<!-- Social links can be added here once public profiles are ready -->
+<br />
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com?user=firstcompile-ai&background=0B0F0D&border=183D22&border_radius=12&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=C4DFCA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=7EA888" alt="GitHub Streak" />
+</div>
 
-<img src="assets/first-compile-footer.svg" alt="First Compile | Md. Shahid — Code. Build. Deploy. Innovate." width="100%" />
+<br />
 
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=firstcompile-ai&bg_color=0B0F0D&color=C4DFCA&line=39FF14&point=00F5D4&area=true&area_color=39FF14&border_color=183D22&hide_border=false&custom_title=Contribution%20Pulse" alt="Contribution Graph" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/first-compile-footer.svg" alt="First Compile Footer" width="100%" />
 </div>
