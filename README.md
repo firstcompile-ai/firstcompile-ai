@@ -1,32 +1,32 @@
-&lt;!-- ============================================================ --&gt;
-&lt;!-- FIRST COMPILE | GITHUB PROFILE README                        --&gt;
-&lt;!-- Developer: Md. Shahid                                        --&gt;
-&lt;!-- Account:   https://github.com/firstcompile-ai                --&gt;
-&lt;!-- Brand:     #39FF14 · #050505 · #0B0F0D · #102B16             --&gt;
-&lt;!-- ============================================================ --&gt;
+<!-- ============================================================ -->
+<!-- FIRST COMPILE | GITHUB PROFILE README                        -->
+<!-- Developer: Md. Shahid                                        -->
+<!-- Account:   https://github.com/firstcompile-ai                -->
+<!-- Brand:     #39FF14 · #050505 · #0B0F0D · #102B16             -->
+<!-- ============================================================ -->
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img src=&quot;assets/first-compile-header.svg&quot; alt=&quot;First Compile — Md. Shahid | Software Engineer &amp;amp; AI Developer&quot; width=&quot;100%&quot; /&gt;
+<img src="assets/first-compile-header.svg" alt="First Compile — Md. Shahid | Software Engineer &amp; AI Developer" width="100%" />
 
-&lt;br /&gt;
+<br />
 
-&lt;a href=&quot;https://github.com/firstcompile-ai&quot;&gt;
-  &lt;img src=&quot;https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1000&amp;color=39FF14&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Md.+Shahid+%7C+First+Compile;Student+%26+Independent+Builder;Software+Engineer+%7C+AI+Developer;Android+%26+Full-Stack+Web+Developer;Code.+Build.+Deploy.+Innovate.&quot; alt=&quot;Code. Build. Deploy. Innovate. — Turning Ideas into Intelligent Software.&quot; width=&quot;100%&quot; /&gt;
-&lt;/a&gt;
+<a href="https://github.com/firstcompile-ai">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&width=600&lines=Md.+Shahid+%7C+First+Compile;Student+%26+Independent+Builder;Software+Engineer+%7C+AI+Developer;Android+%26+Full-Stack+Web+Developer;Code.+Build.+Deploy.+Innovate." alt="Code. Build. Deploy. Innovate. — Turning Ideas into Intelligent Software." width="100%" />
+</a>
 
-&lt;sub&gt;&lt;b&gt;Turning Ideas into Intelligent Software.&lt;/b&gt;&lt;/sub&gt;
+<sub><b>Turning Ideas into Intelligent Software.</b></sub>
 
-&lt;br /&gt;&lt;br /&gt;
+<br /><br />
 
-&lt;a href=&quot;https://github.com/firstcompile-ai&quot;&gt;
-  &lt;img src=&quot;https://img.shields.io/badge/GitHub-firstcompile--ai-0B0F0D?style=for-the-badge&amp;logo=github&amp;logoColor=39FF14&quot; alt=&quot;GitHub: firstcompile-ai&quot; /&gt;
-&lt;/a&gt;
-&lt;img src=&quot;https://komarev.com/ghpvc/?username=firstcompile-ai&amp;style=for-the-badge&amp;color=39FF14&amp;label=PROFILE+VIEWS&amp;base=0&quot; alt=&quot;Profile Views for firstcompile-ai&quot; /&gt;
+<a href="https://github.com/firstcompile-ai">
+  <img src="https://img.shields.io/badge/GitHub-firstcompile--ai-0B0F0D?style=for-the-badge&logo=github&logoColor=39FF14" alt="GitHub: firstcompile-ai" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=firstcompile-ai&style=for-the-badge&color=39FF14&label=PROFILE+VIEWS&base=0" alt="Profile Views for firstcompile-ai" />
 
-&lt;/div&gt;
+</div>
 
-&lt;br /&gt;
+<br />
 
 ## 👨‍💻 About Me
 
@@ -62,39 +62,39 @@ I focus on turning practical ideas into working software while continuously shar
 
 **Android**
 
-
-
-
-
+[https://img.shields.io/badge/Kotlin-0B0F0D?style=for-the-badge&logo=kotlin&logoColor=39FF14]
+[https://img.shields.io/badge/Java-0B0F0D?style=for-the-badge&logo=openjdk&logoColor=39FF14]
+[https://img.shields.io/badge/Jetpack_Compose-0B0F0D?style=for-the-badge&logo=jetpackcompose&logoColor=39FF14]
+[https://img.shields.io/badge/Android-0B0F0D?style=for-the-badge&logo=android&logoColor=39FF14]
 
 **Frontend**
 
-
-
-
-
+[https://img.shields.io/badge/HTML5-0B0F0D?style=for-the-badge&logo=html5&logoColor=39FF14]
+[https://img.shields.io/badge/CSS3-0B0F0D?style=for-the-badge&logo=css3&logoColor=39FF14]
+[https://img.shields.io/badge/JavaScript-0B0F0D?style=for-the-badge&logo=javascript&logoColor=39FF14]
+[https://img.shields.io/badge/React-0B0F0D?style=for-the-badge&logo=react&logoColor=39FF14]
 
 **Backend & Database**
 
-
-
-
-
+[https://img.shields.io/badge/Firebase-0B0F0D?style=for-the-badge&logo=firebase&logoColor=39FF14]
+[https://img.shields.io/badge/Supabase-0B0F0D?style=for-the-badge&logo=supabase&logoColor=39FF14]
+[https://img.shields.io/badge/Node.js-0B0F0D?style=for-the-badge&logo=nodedotjs&logoColor=39FF14]
+[https://img.shields.io/badge/REST_APIs-0B0F0D?style=for-the-badge&logo=postman&logoColor=39FF14]
 
 **AI & Programming**
 
-
-
-
-
-
+[https://img.shields.io/badge/Python-0B0F0D?style=for-the-badge&logo=python&logoColor=39FF14]
+[https://img.shields.io/badge/AI_APIs-0B0F0D?style=for-the-badge&logo=googlegemini&logoColor=39FF14]
+[https://img.shields.io/badge/AI_Integration-0B0F0D?style=for-the-badge&logo=probot&logoColor=39FF14]
+[https://img.shields.io/badge/AI_Agents-0B0F0D?style=for-the-badge&logo=probot&logoColor=39FF14]
+[https://img.shields.io/badge/Prompt_Engineering-0B0F0D?style=for-the-badge&logo=google-gemini&logoColor=39FF14]
 
 **Development Tools**
 
-
-
-
-
+[https://img.shields.io/badge/Git-0B0F0D?style=for-the-badge&logo=git&logoColor=39FF14]
+[https://img.shields.io/badge/GitHub-0B0F0D?style=for-the-badge&logo=github&logoColor=39FF14]
+[https://img.shields.io/badge/GitHub_Actions-0B0F0D?style=for-the-badge&logo=githubactions&logoColor=39FF14]
+[https://img.shields.io/badge/Termux-0B0F0D?style=for-the-badge&logo=gnubash&logoColor=39FF14]
 
 ---
 
@@ -108,7 +108,7 @@ This account is just getting started, and public repositories will be added here
 - **AI Agents & Automation** — reliable tools that streamline real workflows.
 - **Useful Developer Tools** — lightweight utilities that improve everyday coding.
 
-&lt;!-- Add featured project cards here once public repositories are published under firstcompile-ai --&gt;
+<!-- Add featured project cards here once public repositories are published under firstcompile-ai -->
 
 ---
 
@@ -138,39 +138,39 @@ This account is just getting started, and public repositories will be added here
 
 > *This account (`firstcompile-ai`) is newly created, so public repository and contribution metrics will grow naturally over time.*
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img src=&quot;https://github-readme-stats.vercel.app/api?username=firstcompile-ai&amp;show_icons=true&amp;bg_color=0B0F0D&amp;title_color=39FF14&amp;text_color=FFFFFF&amp;icon_color=39FF14&amp;border_color=102B16&amp;hide_border=false&quot; alt=&quot;First Compile GitHub Stats&quot; width=&quot;460&quot; /&gt;
+<img src="https://github-readme-stats.vercel.app/api?username=firstcompile-ai&show_icons=true&bg_color=0B0F0D&title_color=39FF14&text_color=FFFFFF&icon_color=39FF14&border_color=102B16&hide_border=false" alt="First Compile GitHub Stats" width="460" />
 
-&lt;br /&gt;&lt;br /&gt;
+<br /><br />
 
-&lt;img src=&quot;https://streak-stats.demolab.com/?user=firstcompile-ai&amp;background=0B0F0D&amp;border=102B16&amp;stroke=39FF14&amp;ring=39FF14&amp;fire=39FF14&amp;currStreakLabel=39FF14&amp;sideLabels=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=A1A1AA&quot; alt=&quot;First Compile Contribution Streak&quot; width=&quot;460&quot; /&gt;
+<img src="https://streak-stats.demolab.com/?user=firstcompile-ai&background=0B0F0D&border=102B16&stroke=39FF14&ring=39FF14&fire=39FF14&currStreakLabel=39FF14&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A1A1AA" alt="First Compile Contribution Streak" width="460" />
 
-&lt;/div&gt;
+</div>
 
-&lt;br /&gt;
+<br />
 
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Top Languages&lt;/b&gt; (populates automatically once public code repositories are added)&lt;/summary&gt;
-&lt;br /&gt;
-&lt;div align=&quot;center&quot;&gt;
-  &lt;img src=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=firstcompile-ai&amp;layout=compact&amp;bg_color=0B0F0D&amp;title_color=39FF14&amp;text_color=FFFFFF&amp;border_color=102B16&quot; alt=&quot;First Compile Top Languages&quot; width=&quot;380&quot; /&gt;
-&lt;/div&gt;
-&lt;/details&gt;
+<details>
+<summary><b>Top Languages</b> (populates automatically once public code repositories are added)</summary>
+<br />
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=firstcompile-ai&layout=compact&bg_color=0B0F0D&title_color=39FF14&text_color=FFFFFF&border_color=102B16" alt="First Compile Top Languages" width="380" />
+</div>
+</details>
 
-&lt;!-- Note: github-readme-activity-graph.vercel.app currently returns HTTP 402 (unavailable) and was intentionally omitted to prevent broken images. --&gt;
+<!-- Note: github-readme-activity-graph.vercel.app currently returns HTTP 402 (unavailable) and was intentionally omitted to prevent broken images. -->
 
 ---
 
 ## 🏆 GitHub Achievements
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img src=&quot;https://github-trophies.vercel.app/?username=firstcompile-ai&amp;theme=matrix&amp;no-frame=false&amp;no-bg=false&amp;column=3&amp;margin-w=10&amp;margin-h=10&amp;title=-LongTimeUser,NewUser,Commits,Repositories,Stars,Followers,Issues,PullRequest&quot; alt=&quot;First Compile GitHub Trophies&quot; width=&quot;460&quot; /&gt;
+<img src="https://github-trophies.vercel.app/?username=firstcompile-ai&theme=matrix&no-frame=false&no-bg=false&column=3&margin-w=10&margin-h=10&title=-LongTimeUser,NewUser,Commits,Repositories,Stars,Followers,Issues,PullRequest" alt="First Compile GitHub Trophies" width="460" />
 
-&lt;/div&gt;
+</div>
 
-&lt;!-- Using github-trophies.vercel.app mirror because github-profile-trophy.vercel.app currently returns HTTP 402. --&gt;
+<!-- Using github-trophies.vercel.app mirror because github-profile-trophy.vercel.app currently returns HTTP 402. -->
 
 ---
 
@@ -184,10 +184,10 @@ As a student, my journey is built around curiosity, hands-on experimentation, an
 
 ---
 
-&lt;!-- Social links can be added here once public profiles are ready --&gt;
+<!-- Social links can be added here once public profiles are ready -->
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img src=&quot;assets/first-compile-footer.svg&quot; alt=&quot;First Compile | Md. Shahid — Code. Build. Deploy. Innovate.&quot; width=&quot;100%&quot; /&gt;
+<img src="assets/first-compile-footer.svg" alt="First Compile | Md. Shahid — Code. Build. Deploy. Innovate." width="100%" />
 
-&lt;/div&gt;
+</div>
