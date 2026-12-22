@@ -108,7 +108,7 @@
 <br />
 
 <div align="center">
-  <img src="https://ghchart.rshah.org/39FF14/firstcompile-ai" alt="Contribution Graph" width="100%" />
+  <img src="assets/contribution-snake.svg" alt="Contribution Snake Animation" width="100%" />
 </div>
 
 <br />
