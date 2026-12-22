@@ -95,7 +95,7 @@
 ## Live GitHub Telemetry
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=firstcompile-ai&show_icons=true&bg_color=0B0F0D&title_color=39FF14&icon_color=39FF14&text_color=E2F7E6&border_color=183D22&border_radius=12" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=firstcompile-ai&show_icons=true&count_private=true&bg_color=0B0F0D&title_color=39FF14&icon_color=39FF14&text_color=E2F7E6&border_color=183D22&border_radius=12" height="175" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=firstcompile-ai&layout=compact&bg_color=0B0F0D&title_color=39FF14&text_color=E2F7E6&border_color=183D22&border_radius=12" height="175" alt="Top Languages" />
 </div>
 
@@ -108,7 +108,7 @@
 <br />
 
 <div align="center">
-  <img src="assets/contribution-snake.svg" alt="Animated Neon Green Contribution Snake" width="100%" />
+  <img src="https://ghchart.rshah.org/39FF14/firstcompile-ai" alt="Live GitHub Contribution Graph" width="100%" />
 </div>
 
 <br />
