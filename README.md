@@ -11,6 +11,9 @@
 </div>
 
 <div align="center">
+  <a href="https://firstcompile-ai.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-firstcompile--ai.github.io-0B0F0D?style=for-the-badge&logo=googlechrome&logoColor=39FF14" alt="Live Portfolio" />
+  </a>
   <a href="mailto:officialshahid156@gmail.com">
     <img src="https://img.shields.io/badge/Email-officialshahid156%40gmail.com-0B0F0D?style=for-the-badge&logo=gmail&logoColor=39FF14" alt="Email" />
   </a>
