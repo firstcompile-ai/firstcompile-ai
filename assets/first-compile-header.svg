@@ -112,21 +112,21 @@
     <circle class="float-1" cx="780" cy="260" r="2" fill="#39FF14" opacity="0.7"/>
 
     <!-- Status Pill -->
-    <rect x="64" y="48" width="276" height="30" rx="15" fill="#0D1D13" stroke="#1F4F2B" stroke-width="1.2"/>
+    <rect x="64" y="48" width="290" height="30" rx="15" fill="#0D1D13" stroke="#1F4F2B" stroke-width="1.2"/>
     <circle class="pulse-dot" cx="84" cy="63" r="4.5" fill="#39FF14" filter="url(#glow)"/>
-    <text x="100" y="68" fill="#A9F5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.4">SYSTEM ONLINE // BUILD READY</text>
+    <text x="100" y="68" fill="#A9F5B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.4">@FIRSTCOMPILE-AI // ACTIVE</text>
 
     <!-- Main Brand Title -->
     <text x="64" y="148" fill="url(#neonText)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="2.5" filter="url(#glow)">FIRST COMPILE</text>
 
     <!-- Subtitle -->
-    <text x="66" y="186" fill="#C4DFCA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="1.2">MD. SHAHID  <tspan fill="#39FF14">•</tspan>  FULL-STACK ANDROID, WEB &amp; AI ENGINEER</text>
+    <text x="66" y="186" fill="#C4DFCA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="1.2">MD. SHAHID  <tspan fill="#39FF14">•</tspan>  FULL-STACK ANDROID, WEB &amp; AI DEVELOPER</text>
 
-    <!-- Terminal Command Bar -->
-    <rect x="64" y="216" width="620" height="44" rx="10" fill="#070D09" stroke="#1A3B23" stroke-width="1.2"/>
+    <!-- Real Executable Git Command Bar -->
+    <rect x="64" y="216" width="665" height="44" rx="10" fill="#070D09" stroke="#1A3B23" stroke-width="1.2"/>
     <text x="84" y="243" fill="#39FF14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700">$</text>
-    <text x="102" y="243" fill="#E2F7E6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">compile --target=production --stack=android,web,ai --ship=fast</text>
-    <rect class="blink" x="626" y="229" width="8" height="17" fill="#39FF14"/>
+    <text x="102" y="243" fill="#E2F7E6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">git clone https://github.com/firstcompile-ai/firstcompile-ai.git</text>
+    <rect class="blink" x="648" y="229" width="8" height="17" fill="#39FF14"/>
 
     <!-- Outer Neon Border -->
     <rect x="2" y="2" width="1196" height="336" rx="20" fill="none" stroke="#1E4D2B" stroke-width="2"/>

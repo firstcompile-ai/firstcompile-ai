@@ -17,7 +17,9 @@
   <a href="https://github.com/firstcompile-ai?tab=followers">
     <img src="https://img.shields.io/github/followers/firstcompile-ai?label=Followers&style=for-the-badge&color=0B0F0D&labelColor=0B0F0D&logo=github&logoColor=39FF14" alt="GitHub Followers" />
   </a>
-  <img src="https://img.shields.io/badge/Studio-Flexible%20Software-0B0F0D?style=for-the-badge&logo=vercel&logoColor=39FF14" alt="Flexible Software" />
+  <a href="https://github.com/firstcompile-ai?tab=repositories">
+    <img src="https://img.shields.io/github/stars/firstcompile-ai?affiliations=OWNER&label=Stars&style=for-the-badge&color=0B0F0D&labelColor=0B0F0D&logo=github&logoColor=39FF14" alt="GitHub Stars" />
+  </a>
   <img src="https://komarev.com/ghpvc/?username=firstcompile-ai&label=Profile%20Views&color=39FF14&labelColor=0B0F0D&style=for-the-badge" alt="Profile Views" />
 </div>
 
