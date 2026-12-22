@@ -108,7 +108,7 @@
 <br />
 
 <div align="center">
-  <img src="assets/contribution-snake.svg" alt="Contribution Snake Animation" width="100%" />
+  <img src="assets/contribution-snake.svg" alt="Animated Neon Green Contribution Snake" width="100%" />
 </div>
 
 <br />
