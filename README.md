@@ -108,7 +108,7 @@
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=firstcompile-ai&bg_color=0B0F0D&color=C4DFCA&line=39FF14&point=00F5D4&area=true&area_color=39FF14&border_color=183D22&hide_border=false&custom_title=Contribution%20Pulse" alt="Contribution Graph" width="100%" />
+  <img src="https://ghchart.rshah.org/39FF14/firstcompile-ai" alt="Contribution Graph" width="100%" />
 </div>
 
 <br />
